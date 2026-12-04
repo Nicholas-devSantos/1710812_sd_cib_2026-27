@@ -1,0 +1,4 @@
+start server1_a.py
+start server1_b.py
+start server1_c.py
+run client1.py
