@@ -1,0 +1,20 @@
+start server_1.py
+start server_2.py
+start server_3.py
+run cliente.py
+
+Protocolo MPC entre S1, S2 e S3
+
+Passo 1: O Cliente envia x ao server_1
+Passo 2: O Cliente envia y ao server_2
+Passo 3: O server_1 ira gerar um número aleatório (r)
+Passo 4: O server_1 irá calcular (x'= x + r)
+Passo 5: O server_1 irá enviar (x') para o server_3
+Passo 6: O server_1 irá enviar (r) para o server_2
+Passo 7: O server_2 recebe o número aleatório (r)
+Passo 8: O server_2 irá calcular (y'= y + r)
+Passo 9: O server_2 irá enviar (y') para o server_3
+Passo 10: O server_3 receberá (x')
+Passo 11: O server_3 receberá (y')
+Passo 12: O server_3 irá calcular (Z = |x' - y'| = |x - y|)
+Passo 13: O server_3 enviará o resultado da conta |x - y| ao Cliente
